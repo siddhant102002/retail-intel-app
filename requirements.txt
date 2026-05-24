@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+anthropic
+python-dotenv
+langchain
+langchain-community
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+python-docx
